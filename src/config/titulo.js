@@ -1,1 +1,2 @@
-module.exports = 'Titulo del componente formativo'
+module.exports =
+  'Consideraciones para la manipulación y verificación del estado de los especímenes recolectados'
