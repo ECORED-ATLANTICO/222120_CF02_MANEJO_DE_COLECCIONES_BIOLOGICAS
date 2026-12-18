@@ -20,7 +20,7 @@ export default {
       tema: 'Gestión y evaluación del plan de contingencia',
       titulo: 'Cuestionario',
       introduccion:
-        '<b>Objetivo:</b> analizar situaciones de implementación y adaptación del plan de contingencia, verificar sus resultados mediante el ciclo PHVA y seleccionar acciones preventivas, correctivas y de mejora, para fortalecer decisiones orientadas a la protección del personal sanitario.',
+        '<b>Objetivo:</b> verificar tu comprensión y aplicación sobre la gestión de información, la preservación e identificación, el almacenamiento y transporte, y la verificación de integridad de los especímenes biológicos recolectados.',
       barajarPreguntas: true,
       titulo_aprobado: '¡EXCELENTE!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -28,716 +28,714 @@ export default {
         {
           id: 1,
           texto:
-            'Antes de una jornada, se confirman cambios en la seguridad de la vía. ¿Qué actuación permite aplicar el plan de acuerdo con el contexto actual?',
+            '¿Qué acción fortalece la trazabilidad de un espécimen biológico desde su recolección en campo hasta su incorporación en una colección?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Conservar la valoración anterior y verificarla al llegar.',
-              esCorrecta: false,
+                'Asignar un código único y mantenerlo consistente en la etiqueta, libreta de campo y base de datos.',
+              esCorrecta: true,
             },
             {
               id: 'b',
               texto:
-                'Usar las medidas de una jornada previa en otro territorio.',
+                'Cambiar el código de identificación en cada etapa del laboratorio para diferenciar los procesos.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'Actualizar la valoración y comprobar las medidas antes de decidir el desplazamiento.',
-              esCorrecta: true,
+                'Registrar únicamente el nombre común del organismo sin incluir datos geográficos ni temporales.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Consultar únicamente la experiencia personal del equipo.',
+              texto:
+                'Almacenar los registros de campo por separado sin vincularlos al recipiente de la muestra.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relacionas los cambios del contexto con una nueva valoración y con la comprobación de las medidas antes de decidir.',
+            'Reconoces que mantener un código único y uniforme en todos los soportes documentales garantiza el seguimiento y la trazabilidad del espécimen.',
           mensaje_incorrecto:
-            'Revisa la información actual: necesitas valorar el efecto de los cambios y comprobar las medidas antes de mantener, ajustar o reprogramar la actividad.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 2,
           texto:
-            'El equipo comprueba un canal alternativo, pero permanece una restricción de acceso confirmada. ¿Qué conclusión es adecuada?',
+            'De acuerdo con el Decreto 1376 de 2013, ¿cuáles son algunos de los datos básicos inherentes que deben acompañar al material biológico recolectado?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'La comunicación mejora una capacidad, pero la decisión debe considerar la restricción pendiente.',
-              esCorrecta: true,
+                'El costo de los insumos, la marca de los equipos y el número de fotografías tomadas.',
+              esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'La prueba del canal permite iniciar el desplazamiento previsto.',
-              esCorrecta: false,
+                'La información taxonómica, localidad de colecta, altitud, coordenadas geográficas, fecha y datos del colector.',
+              esCorrecta: true,
             },
             {
               id: 'c',
               texto:
-                'La restricción deja de ser relevante porque existe apoyo telefónico.',
+                'Únicamente el nombre del laboratorio receptor y la temperatura del cuarto de almacenamiento.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'La comprobación del canal reemplaza la revisión de las demás condiciones.',
+                'El inventario general de toda la colección y el cronograma anual de salidas de campo.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Distingues una capacidad fortalecida de una amenaza que permanece. La decisión necesita considerar el conjunto de condiciones.',
+            'Identificas los datos básicos establecidos por la normativa para contextualizar científicamente y documentar cada espécimen recolectado.',
           mensaje_incorrecto:
-            'Revisa el alcance de la prueba: disponer de comunicación no resuelve la restricción de acceso ni autoriza automáticamente el desplazamiento.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 3,
           texto:
-            'El plan incluye un teléfono de apoyo, pero no hay evidencia de su funcionamiento durante el recorrido. ¿Qué medida permite comprobar esta capacidad?',
+            'En la gestión de información biológica, ¿a qué categoría pertenecen datos como la longitud corporal, el sexo, la edad y el estado de desarrollo de un organismo?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Registrar el número en una nueva copia del plan.',
+              texto: 'Datos ambientales.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Solicitar al equipo que memorice el contacto.',
+              texto: 'Datos geográficos.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto:
-                'Dar por disponible el apoyo porque figura en el documento.',
-              esCorrecta: false,
+              texto: 'Datos biológicos.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto:
-                'Probar el canal en condiciones pertinentes y confirmar quién recibe los avisos.',
-              esCorrecta: true,
+              texto: 'Datos temporales.',
+              esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Compruebas el funcionamiento del recurso y la recepción del apoyo, en lugar de limitarte a su existencia documental.',
+            'Distingues que los datos biológicos describen las características morfológicas y atributos propios del organismo recolectado.',
           mensaje_incorrecto:
-            'Distingue lo previsto de lo comprobado: necesitas probar el canal y verificar que exista un responsable disponible para recibir las alertas.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 4,
           texto:
-            'Durante una atención se anuncia una agresión y la seguridad está comprometida. ¿Qué actuación tiene prioridad?',
+            'Durante una jornada de muestreo, ¿qué tipo de fuente de información constituyen las libretas de campo, las etiquetas y los registros directos de coordenadas?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Completar el análisis del riesgo antes de solicitar apoyo.',
+              texto: 'Fuentes secundarias.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Aplicar las medidas de protección y activar el apoyo según la situación.',
-              esCorrecta: true,
+              texto: 'Fuentes terciarias de archivo.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto:
-                'Mantener el diálogo hasta lograr una explicación del usuario.',
+              texto: 'Fuentes bibliográficas externas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Esperar el cierre del evento para aplicar la ruta de respuesta.',
-              esCorrecta: false,
+              texto: 'Fuentes primarias.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Priorizas la protección y el apoyo oportuno. El diligenciamiento de instrumentos no debe retrasar la respuesta ante peligro inmediato.',
+            'Comprendes que las fuentes primarias proporcionan información obtenida directamente durante la observación, recolección o manipulación en campo.',
           mensaje_incorrecto:
-            'Revisa la prioridad: ante peligro inmediato necesitas protección y apoyo. La matriz, los registros o la conversación no deben retrasar esas acciones.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 5,
           texto:
-            'La persona responsable de recibir alertas cambia de turno. ¿Qué ajuste permite mantener la coordinación prevista?',
+            '¿Cuál criterio de gestión de información exige comprobar que el código registrado en la etiqueta de una muestra coincida exactamente con el de la base de datos?',
           imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Designar un reemplazo disponible, comunicar sus funciones y comprobar el contacto.',
+              texto: 'Consistencia.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Actualizar el nombre en el archivo sin informar al equipo.',
+              texto: 'Pertinencia.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto:
-                'Mantener el contacto anterior hasta la siguiente evaluación.',
+              texto: 'Clasificación.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Pedir al personal expuesto que decida a quién llamar durante el evento.',
+              texto: 'Temporalidad.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Vinculas la adaptación con una responsabilidad conocida, un reemplazo disponible y una comprobación de funcionamiento.',
+            'Identificas que la consistencia asegura que los datos coincidan entre los diferentes documentos y sistemas utilizados.',
           mensaje_incorrecto:
-            'Revisa la adaptación del plan: cambiar el documento no basta. Necesitas comunicar las funciones y verificar la disponibilidad del apoyo.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 6,
           texto:
-            'Durante la preparación se identifica una falla existente en el canal principal. Se corrige y se comprueba una alternativa. Según su propósito, ¿a qué corresponde esta intervención?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué estándar internacional establece términos y campos comunes para describir e intercambiar registros de biodiversidad como el nombre científico, fecha y localidad?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Al registro de consecuencias que ya ocurrieron.',
+              texto: 'Audubon Core.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'A la prevención de una condición que todavía no existe.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'A la mitigación de una condición de riesgo identificada.',
+              texto: 'Darwin Core (DwC).',
               esCorrecta: true,
             },
             {
+              id: 'c',
+              texto: 'Dublin Core.',
+              esCorrecta: false,
+            },
+            {
               id: 'd',
-              texto:
-                'A la evaluación final sin modificación de las condiciones.',
+              texto: 'EML (Ecological Metadata Language).',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces que la intervención reduce una condición de riesgo existente, aunque se realice antes de la jornada.',
+            'Reconoces que Darwin Core (DwC) estandariza los términos básicos para documentar y compartir registros de biodiversidad.',
           mensaje_incorrecto:
-            'Diferencia el propósito del momento: al intervenir una falla existente desarrollas mitigación. Realizarla antes de la jornada no cambia ese propósito.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 7,
           texto:
-            'El equipo envía una alerta por el canal alternativo y no recibe confirmación. ¿Qué actuación permite comprobar que la coordinación recibió el aviso?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'Si durante una revisión especializada se determina una nueva especie para un espécimen ya catalogado, ¿qué acción corresponde en el historial de modificaciones?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Registrar el envío como prueba suficiente de apoyo activado.',
+                'Eliminar por completo el registro original para evitar confusiones en el catálogo.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Utilizar el mecanismo de confirmación o la alternativa prevista según el plan.',
-              esCorrecta: true,
+                'Crear un nuevo código de colección y descartar la etiqueta de campo inicial.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Cerrar la comunicación para evitar un segundo contacto.',
-              esCorrecta: false,
+              texto:
+                'Registrar la actualización taxonómica junto con su motivo y responsable, conservando la identificación anterior.',
+              esCorrecta: true,
             },
             {
               id: 'd',
               texto:
-                'Suponer que el responsable está gestionando la respuesta.',
+                'Omitir el cambio en la base de datos hasta realizar una nueva recolección en campo.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Distingues el envío del aviso de su recepción confirmada. La coordinación necesita comprobarse mediante los mecanismos previstos.',
+            'Comprendes que conservar los antecedentes y documentar los motivos y responsables de cada cambio fortalece la trazabilidad documental.',
           mensaje_incorrecto:
-            'Revisa la comunicación: enviar un mensaje no demuestra que haya sido recibido. Necesitas aplicar la confirmación o la alternativa prevista, manteniendo la protección.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 8,
           texto:
-            '¿Cómo se desarrolla una simulación de mesa de una situación de violencia de forma controlada?',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál es la principal diferencia entre la conservación preliminar y la preservación de especímenes biológicos?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Se bloquean las salidas para comprobar la reacción del equipo.',
+                'La conservación preliminar utiliza únicamente congelación profunda y la preservación solo secado al aire.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Se representan agresiones físicas sin informar a los participantes.',
+                'La conservación preliminar es definitiva en el museo y la preservación solo se aplica en campo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Se reproduce una amenaza real en el lugar de atención.',
+              texto:
+                'No existe diferencia técnica, pues ambos términos describen exactamente el mismo procedimiento.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Se describen cambios ficticios y actuaciones, sin contacto físico y con posibilidad de interrumpir.',
+                'La conservación preliminar aplica medidas temporales tras la colecta, mientras la preservación usa métodos físicos o químicos para evitar la descomposición a mediano o largo plazo.',
               esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces que la simulación de mesa permite analizar decisiones sin reproducir físicamente una situación peligrosa.',
+            'Diferencias las medidas temporales de protección inmediata en campo frente a los tratamientos físicos o químicos destinados a estabilizar el material.',
           mensaje_incorrecto:
-            'Revisa las condiciones del ejercicio: necesitas un escenario ficticio y controlado, actuaciones descritas verbalmente y posibilidad de solicitar la interrupción.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 9,
           texto:
-            'Una simulación supone acceso seguro y muestra una respuesta adecuada. En el territorio real permanece una restricción confirmada. ¿Qué decisión está sustentada?',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Qué método de preservación es el más adecuado para ejemplares botánicos destinados a incorporarse a un herbario?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Reprogramar la jornada porque la respuesta simulada fue adecuada.',
-              esCorrecta: false,
+                'Preservación por secado mediante prensas y materiales absorbentes.',
+              esCorrecta: true,
             },
             {
               id: 'b',
               texto:
-                'Dar por resuelta la restricción mediante el resultado del ejercicio.',
+                'Inmersión permanente en formol concentrado sin secado previo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto:
-                'Mantener pendiente la decisión de desplazamiento hasta verificar las condiciones reales.',
-              esCorrecta: true,
+              texto: 'Congelación a -80 °C en tubos criogénicos sin prensado.',
+              esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Sustituir la verificación territorial por el registro de la simulación.',
+                'Montaje directo en alfileres entomológicos sin deshidratación.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Diferencias las condiciones ficticias de las reales. El resultado de una simulación no resuelve una amenaza del territorio.',
+            'Reconoces que el prensado y secado con materiales absorbentes mantiene las estructuras vegetales óptimas para colecciones de herbario.',
           mensaje_incorrecto:
-            'Revisa el alcance del ejercicio: comprobar una respuesta simulada no demuestra seguridad de acceso. Necesitas información actualizada sobre las condiciones reales.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 10,
           texto:
-            'En una simulación se observa el uso del canal alternativo, pero no hay evidencia sobre la coordinación posterior del apoyo. ¿Cómo debe registrarse este último aspecto?',
-          imagen: '@/assets/actividad/imagen5.png',
+            'Para conservar tejidos destinados a análisis moleculares o estudios genéticos, ¿qué método de preservación y almacenamiento se recomienda aplicar?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Como realizado, porque se utilizó el canal.',
+              texto:
+                'Secado al sol sobre papel absorbente a temperatura ambiente.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Como no verificable, por falta de evidencia suficiente.',
+              texto:
+                'Preservación por congelación a temperaturas bajo cero en equipos especializados.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Como innecesario, porque el ejercicio terminó.',
+              texto:
+                'Montaje en seco dentro de cajas de madera sin control térmico.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Como incumplido, únicamente porque no quedó registrado.',
+              texto:
+                'Exposición prolongada a soluciones fijadoras que degraden los ácidos nucleicos.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Distingues la ausencia de evidencia de la demostración de un incumplimiento. El resultado no verificable señala información pendiente.',
+            'Identificas que las temperaturas bajo cero preservan la estabilidad molecular de componentes como el ADN y el ARN.',
           mensaje_incorrecto:
-            'Revisa los registros: si no tienes evidencia suficiente, el aspecto es no verificable. No puedes afirmar automáticamente que se cumplió o incumplió.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 11,
           texto:
-            'Antes de probar el mecanismo de alertas, se definen responsables, recursos y criterios de comprobación. ¿Qué fase del PHVA se desarrolla principalmente?',
+            'Antes de manipular especímenes recolectados para aplicar una técnica de preservación, ¿qué actividad debe realizarse primero en la preparación de insumos?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verificar, porque ya se dispone de una propuesta.',
+              texto:
+                'Ubicar los frascos directamente en las estanterías definitivas de la colección.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Actuar, porque cualquier definición es una mejora comprobada.',
+                'Mezclar todas las soluciones preservantes disponibles en un solo contenedor.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Hacer, porque se asignan funciones en el documento.',
-              esCorrecta: false,
+              texto:
+                'Identificar los requerimientos según el grupo biológico, el objetivo del estudio y el método establecido.',
+              esCorrecta: true,
             },
             {
               id: 'd',
               texto:
-                'Planear, porque se establece qué se realizará y cómo se comprobará.',
-              esCorrecta: true,
+                'Descartar las etiquetas de campo para reemplazarlas por notas verbales.',
+              esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Ubicas en Planear la definición de medidas, recursos, responsabilidades y criterios previos a su comprobación.',
+            'Comprendes que reconocer las necesidades del grupo biológico y el protocolo orienta la selección adecuada de materiales y sustancias.',
           mensaje_incorrecto:
-            'Revisa el PHVA: definir lo esperado antes de la ejecución corresponde a Planear. Todavía no has comprobado resultados de la medida.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 12,
           texto:
-            'El equipo ejecuta la prueba del canal alternativo y registra las actuaciones. ¿Qué fase del PHVA representa esta ejecución?',
+            '¿Cuál es la función principal del rotulado en el manejo de especímenes biológicos?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Hacer.',
-              esCorrecta: true,
+              texto:
+                'Decorar los frascos y cajas de almacenamiento para facilitar su exhibición pública.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Planear.',
+              texto:
+                'Sustituir por completo el registro de datos en las libretas de campo y bases de datos.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Verificar.',
+              texto:
+                'Indicar únicamente el precio comercial de los recipientes utilizados en el laboratorio.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Actuar.',
-              esCorrecta: false,
+              texto:
+                'Incorporar información clara y resistente en etiquetas asociadas a la muestra para mantener su identidad y correspondencia documental.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces que Hacer consiste en aplicar las disposiciones previstas y registrar las actuaciones relevantes.',
+            'Reconoces que un rotulado legible y resistente previene confusiones y vincula físicamente cada espécimen con sus registros.',
           mensaje_incorrecto:
-            'Diferencia ejecutar de evaluar: realizar la prueba y registrar las actuaciones corresponde a Hacer; contrastar sus resultados con criterios corresponde a Verificar.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 13,
           texto:
-            'La evaluación contrasta los registros de comunicación con los criterios definidos para la recepción de alertas. ¿A qué fase corresponde?',
+            "En un sistema de codificación como 'ENT-0025', ¿qué representa el segmento de letras 'ENT'?",
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Hacer.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Verificar.',
+              texto:
+                'El prefijo de colección que identifica la colección o el tipo de registro.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto:
+                'La fecha exacta en la que se realizó la captura en campo.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Actuar.',
+              texto: 'La altitud sobre el nivel del mar del sitio de muestreo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Planear.',
+              texto: 'El nombre científico completo de la especie recolectada.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identificas Verificar como el contraste entre evidencias y criterios para reconocer resultados y diferencias.',
+            'Distingues que el prefijo institucional permite identificar la colección biológica a la que pertenece el ejemplar.',
           mensaje_incorrecto:
-            'Revisa el propósito: cuando comparas lo observado con lo esperado desarrollas Verificar, aunque la prueba se haya ejecutado previamente.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 14,
           texto:
-            'A partir de un hallazgo, la institución ajusta las responsabilidades, comunica el cambio y dispone una nueva comprobación. ¿Qué fase del PHVA representa principalmente esta intervención?',
+            '¿Qué técnica de identificación taxonómica consiste en consultar herramientas estructuradas mediante preguntas o características observables contrastantes para determinar una familia o género?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Planear, sin relación con resultados anteriores.',
+              texto: 'Análisis morfométrico con calibrador digital.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Hacer, limitada a repetir el ejercicio sin cambios.',
-              esCorrecta: false,
+              texto: 'Uso de claves taxonómicas.',
+              esCorrecta: true,
             },
             {
               id: 'c',
-              texto:
-                'Verificar, limitada a describir la dificultad encontrada.',
+              texto: 'Preservación en medio líquido.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Actuar, porque transforma el hallazgo en ajustes y seguimiento.',
-              esCorrecta: true,
+              texto: 'Embalaje de contención múltiple.',
+              esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Reconoces Actuar como la intervención derivada de hallazgos. Sus resultados deben comprobarse e incorporarse a la planeación.',
+            'Identificas que las claves taxonómicas guían paso a paso la determinación del grupo biológico mediante caracteres observables.',
           mensaje_incorrecto:
-            'Revisa la relación con el hallazgo: ajustar y comunicar las medidas para atenderlo corresponde principalmente a Actuar, con comprobación posterior de resultados.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 15,
           texto:
-            'El aviso se confirmó después del segundo intento y no se había definido un reemplazo del receptor. ¿Qué formulación sustenta mejor el hallazgo?',
+            'Al transportar recipientes de vidrio con especímenes conservados en medio líquido, ¿qué tipo de embalaje evita el contacto directo entre frascos y absorbe vibraciones?',
           imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'El registro evidencia confirmación tardía y la revisión de funciones muestra ausencia de reemplazo.',
-              esCorrecta: true,
+              texto: 'Carpetas abiertas de cartulina sin protección lateral.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'El equipo carece de compromiso, porque necesitó repetir el aviso.',
+              texto: 'Bolsas plásticas flexibles sin separadores internos.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'La comunicación fue plenamente eficaz, porque finalmente hubo confirmación.',
-              esCorrecta: false,
+                'Embalaje con material amortiguador, como separadores de espuma entre recipientes.',
+              esCorrecta: true,
             },
             {
               id: 'd',
               texto:
-                'La causa fue la falta de atención del receptor, sin necesidad de revisar otros soportes.',
+                'Cajas entomológicas diseñadas exclusivamente para insectos secos.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relacionas hechos observados con la revisión de funciones y evitas atribuir causas personales sin evidencia.',
+            'Comprendes que los materiales amortiguadores y separadores previenen golpes, fracturas y derrames durante el traslado.',
           mensaje_incorrecto:
-            'Sustenta el hallazgo con registros y criterios. El resultado final no elimina la dificultad, y las causas necesitan contrastarse con evidencia.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 16,
           texto:
-            'Durante el ejercicio se confirma el aviso pendiente. Después se define un reemplazo para intervenir la causa comprobada de la demora. ¿Cómo se distinguen ambas acciones?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿En qué consiste el embalaje de contención múltiple utilizado para reducir riesgos de fugas o exposición durante el transporte?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'La primera es mejora y la segunda es una corrección documental.',
+                'Guardar varios especímenes de distintas localidades sueltos dentro de un mismo frasco.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Ambas son acciones preventivas porque ocurrieron en una simulación.',
+                'Transportar las muestras sin tapa para permitir la ventilación constante del preservante.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'La primera es corrección y la segunda es acción correctiva.',
-              esCorrecta: true,
+                'Utilizar únicamente una caja de cartón corrugado sin sellado interno.',
+              esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'La primera es acción correctiva y la segunda es solo registro.',
-              esCorrecta: false,
+                'Disponer varias barreras de protección: un recipiente primario cerrado dentro de un envase secundario estanco y un embalaje exterior resistente.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Distingues resolver una situación puntual de intervenir su causa para evitar que se repita.',
+            'Reconoces que las barreras sucesivas de contención protegen tanto el material biológico como al personal y el entorno ante posibles derrames.',
           mensaje_incorrecto:
-            'Revisa los propósitos: confirmar el aviso pendiente corrige la situación; definir el reemplazo ante la causa comprobada constituye una acción correctiva.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 17,
           texto:
-            'Otro equipo aún no ha presentado demoras, pero se identifica un vacío potencial en la recepción de alertas. Se asigna y prepara un reemplazo antes de la actividad. ¿Qué acción corresponde?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'En Colombia, ¿qué norma establece el Salvoconducto Único Nacional en Línea (SUNL) para amparar la movilización de especímenes de la diversidad biológica cuando aplica?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Corrección de una demora ocurrida.',
-              esCorrecta: false,
+              texto: 'Resolución 1909 de 2017.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Acción correctiva sobre una falla comprobada del equipo.',
+              texto: 'Decreto 1496 de 2018.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Registro de un daño ocurrido.',
+              texto: 'Resolución 773 de 2021.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Acción preventiva sobre una causa potencial.',
-              esCorrecta: true,
+              texto: 'Decreto 1079 de 2015.',
+              esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoces una intervención sobre una causa potencial antes de que produzca una dificultad en ese equipo.',
+            'Identificas la normativa ambiental colombiana que regula el salvoconducto para el transporte legal de especímenes silvestres.',
           mensaje_incorrecto:
-            'Distingue lo ocurrido de lo potencial: si intervienes anticipadamente una causa que aún no produjo la dificultad, desarrollas una acción preventiva.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 18,
           texto:
-            'El directorio de apoyo está actualizado y funciona, pero su consulta puede simplificarse. Se reorganiza para facilitar el acceso sin que exista una falla identificada. ¿Qué acción representa?',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Cuando se manipulan o transportan sustancias preservantes químicas peligrosas, ¿qué sistema normativo adoptado por el Decreto 1496 de 2018 orienta su clasificación y etiquetado de peligros?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Corrección de un aviso sin confirmar.',
+              texto: 'El estándar Darwin Core (DwC).',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Acción de mejora de una capacidad existente.',
+              texto: 'El Sistema Globalmente Armonizado (SGA).',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Acción correctiva ante una causa comprobada de demora.',
+              texto: 'El Sistema de Información sobre Biodiversidad (SiB).',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Reporte de un incidente ocurrido.',
+              texto: 'El protocolo de prensado botánico.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Identificas una acción que optimiza una capacidad existente, sin depender de que se haya presentado una falla.',
+            'Reconoces que el Sistema Globalmente Armonizado (SGA) permite identificar peligros químicos mediante etiquetas y fichas de datos de seguridad.',
           mensaje_incorrecto:
-            'Revisa la finalidad: facilitar la consulta de un recurso que funciona es una oportunidad de mejora, no una corrección de una situación ocurrida.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 19,
           texto:
-            'Después del ajuste, dos pruebas registran confirmación en el primer intento. ¿Qué conclusión permite la evidencia?',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Durante la verificación de integridad en una colección húmeda, ¿qué variable resulta crítica revisar periódicamente para evitar la desecación del espécimen?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'La acción garantiza el funcionamiento en cualquier escenario.',
+                'La cantidad de alfileres entomológicos disponibles en el gabinete.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Actualizar el documento fue suficiente para demostrar eficacia general.',
+                'El grosor del papel periódico usado en las prensas botánicas.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'El ajuste muestra un resultado favorable en las condiciones ensayadas y requiere seguimiento.',
+                'Las condiciones y el nivel del líquido preservante dentro del recipiente.',
               esCorrecta: true,
             },
             {
               id: 'd',
-              texto:
-                'La confirmación reemplaza la revisión de las condiciones de acceso al territorio.',
+              texto: 'El color de las carpetas de cartón del herbario.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Interpretas el resultado junto con sus límites. La evidencia favorece el ajuste probado, pero requiere seguimiento ante cambios.',
+            'Comprendes que verificar el nivel y estado del líquido preservante asegura que el espécimen permanezca cubierto y estable.',
           mensaje_incorrecto:
-            'Revisa el alcance: dos pruebas no demuestran funcionamiento en todos los escenarios ni resuelven otras amenazas. Necesitas mantener el seguimiento.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 20,
           texto:
-            '¿Qué contenido permite que el informe sustente decisiones y seguimiento del plan?',
-          imagen: '@/assets/actividad/imagen5.png',
+            '¿Cuál es la diferencia fundamental entre las actividades de monitoreo y verificación de las condiciones de preservación?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Contexto, criterios, evidencias, hallazgos, acciones, responsables, plazos y resultados comprobados.',
-              esCorrecta: true,
+                'El monitoreo solo se hace una vez al año y la verificación nunca requiere registros escritos.',
+              esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Una lista de participantes y fotografías, sin relación con los criterios.',
+                'El monitoreo consiste en desechar muestras antiguas y la verificación en recolectar nuevas.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'Una copia actualizada del plan sin resultados de su aplicación.',
+                'Son términos idénticos que se aplican únicamente durante el transporte aéreo.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Una conclusión de seguridad general basada solo en la opinión del equipo.',
-              esCorrecta: false,
+                'El monitoreo realiza observaciones y mediciones periódicas, mientras la verificación compara esos resultados con criterios técnicos para determinar si son adecuados.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Integras los elementos que permiten relacionar la evaluación con acciones y resultados verificables.',
+            'Distingues el seguimiento periódico de variables (monitoreo) de la evaluación frente a parámetros técnicos establecidos (verificación).',
           mensaje_incorrecto:
-            'Revisa el informe: necesitas vincular el contexto y los criterios con evidencias, hallazgos, acciones, responsables, plazos y resultados de seguimiento.',
+            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
         },
       ],
       mensaje_final_aprobado:
-        '¡Muy bien! Has alcanzado al menos el 70 % de respuestas correctas. Has fortalecido tus conocimientos para implementar, adaptar y evaluar el plan de contingencia. Revisa la retroalimentación y los temas que aún necesites afianzar.',
+        '¡Excelente! Ha superado la actividad y demuestra sólidos conocimientos sobre el componente formativo.',
       mensaje_final_reprobado:
-        'Continúa fortaleciendo tus conocimientos. Revisa la retroalimentación, retoma los apartados relacionados con tus respuestas incorrectas y vuelve a realizar la actividad para afianzar tus decisiones.',
+        'No ha superado la actividad. Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
     },
   }),
 }

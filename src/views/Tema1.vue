@@ -517,7 +517,7 @@
           .row(numero="4" titulo="Filtrar datos")
             .col-12
               p.mb-2 Localizar registros específicos que cumplan condiciones determinadas (por ejemplo, una especie o un sitio).
-              p.mb-2 #[strong Filtro:] Especie: #[em Atelopus] sp.
+              p.mb-2 #[strong Filtro:] especie: #[em Atelopus] sp.
               p.mb-2 #[strong Registro mostrado:]
               .bg-color-white.p-3.br-10
                 .row.g-2
@@ -526,7 +526,7 @@
                   .col-sm-4
                     p.mb-0 #[strong Especie:] #[em Atelopus] sp.
                   .col-sm-4
-                    p.mb-0 #[strong Localidad:] Vereda El Roble
+                    p.mb-0 #[strong Localidad:] vereda El Roble
 
           .row(numero="5" titulo="Realizar cálculos")
             .col-12
@@ -573,14 +573,14 @@
               ul.lista-ul.mb-3
                 li.mb-0
                   i.lista-ul__vineta
-                  span Registros por grupo biológico: Anfibio, Reptil, Ave, Mamífero y Planta.
+                  span Registros por grupo biológico: anfibio, reptil, ave, mamífero y planta.
                 li.mb-0
                   i.lista-ul__vineta
-                  span Tipos de muestra: Fotografía (40 %), Muestra (20 %), Observación (20 %) y Huellas (20 %).
+                  span Tipos de muestra: fotografía (40 %), muestra (20 %), observación (20 %) y huellas (20 %).
 
               p.text-bold.mb-2 Información complementaria de la hoja de cálculo central
-              p.mb-1 #[strong Encabezados:] Código, Grupo biológico, Especie, Localidad, Fecha, Coordenadas, Colector y Observaciones.
-              p.mb-1 #[strong Grupos biológicos registrados:] Anfibio, Reptil, Ave, Mamífero y Planta.
+              p.mb-1 #[strong Encabezados:] código, grupo biológico, especie, localidad, fecha, coordenadas, colector y observaciones.
+              p.mb-1 #[strong Grupos biológicos registrados:] anfibio, reptil, ave, mamífero y planta.
               p.mb-0 #[strong Total de registros:] 5.
 
 

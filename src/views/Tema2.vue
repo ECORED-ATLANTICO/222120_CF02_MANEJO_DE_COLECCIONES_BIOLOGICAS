@@ -584,7 +584,7 @@
                 img(src="@/assets/curso/tema2/img41.png", data-aos="fade-right").w-md-50.mx-md-auto
             .col-lg-7.order-1.order-lg-1.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              p(data-aos="fade-left").mb-4 A continuación, lo invitamos a consultar el siguiente pódcast:
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Del análisis a la respuesta"
                 tiempo
