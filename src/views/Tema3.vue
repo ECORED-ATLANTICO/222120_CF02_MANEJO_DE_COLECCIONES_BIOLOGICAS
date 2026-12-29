@@ -454,7 +454,7 @@
             img(src='@/assets/curso/tema3/img27.png', alt='', style="max-width: 90px;").mx-auto.mb-3
             h4.text-center.mb-2 Registrador de datos (#[em data logger])
             p.mb-2.text-center Registrar automáticamente las variaciones de las condiciones ambientales durante un periodo.
-            p.mb-0.text-center #[strong Ejemplo de lectura:] #[em Data Logger] −20.0 °C.
+            p.mb-0.text-center #[strong Ejemplo de lectura:] #[em data logger] −20.0 °C.
 
           .tarjeta.bg-color-02.p-4.h-100.br-15
             img(src='@/assets/curso/tema3/img26.png', alt='', style="max-width: 90px;").mx-auto.mb-3

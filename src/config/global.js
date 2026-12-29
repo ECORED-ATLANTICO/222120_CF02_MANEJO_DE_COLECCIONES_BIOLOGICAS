@@ -345,8 +345,28 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'María Fernanda Morales Angulo',
-          cargo: 'Evaluadora instruccional',
+          nombre: 'Diana Zuleyi Cruz Gonzáles',
+          cargo: 'Instructora G20',
+          centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
+        },
+        {
+          nombre: 'Margarita Inés Viloria Villegas',
+          cargo: 'Profesional G04',
+          centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
+        },
+        {
+          nombre: 'Jhon Cesar Neita',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Daniel Jara Hurtado',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Jair Coll Gallardo',
+          cargo: 'Evaluador instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -356,7 +376,7 @@ export default {
       autores: [
         {
           nombre: 'Carmen Alicia Martínez Torres',
-          cargo: 'Diseñadora de contenidos digitales',
+          cargo: 'Diseñadora web',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -365,14 +385,34 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Alexander Rafael Acosta Bedoya',
-          cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Zuleidy María Ruiz Torres',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
         {
-          nombre: 'Nelson Iván Vera Briceño',
+          nombre: 'Juan Felipe Cuenca Chacón',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locutora',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramo',
+          cargo: 'Locutor',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'José Eduardo Solano Rivero',
           cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
       ],
     },
@@ -380,7 +420,7 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Luz Karime Amaya Cabra',
+          nombre: 'Laura Daniela Burgos Rueda',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
@@ -390,13 +430,13 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Luis Gabriel Urueta',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          nombre: 'Luz Karime Amaya Cabra',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Validadora y vinculadora de recursos educativos digitales',
+          nombre: 'Luis Gabriel Urueta',
+          cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],

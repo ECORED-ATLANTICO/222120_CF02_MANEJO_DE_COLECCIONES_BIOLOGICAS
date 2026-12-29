@@ -279,7 +279,7 @@
               h4 ¿Sabías que?
               p(data-aos="fade-left").mb-4 A continuación, lo invitamos a consultar el siguiente pódcast:
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
-                texto="Del análisis a la respuesta"
+                texto="Proteger para conservar: almacenamiento, transporte y verificación"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast2.mp3')"
               )

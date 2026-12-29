@@ -229,7 +229,7 @@
               p.mb-0 En el manejo de colecciones biológicas, una preparación apropiada permite reducir los riesgos de contaminación, deterioro, pérdida de muestras y errores durante los procedimientos. Asimismo, favorece la seguridad del personal, el uso eficiente de los recursos y el cumplimiento de los protocolos técnicos establecidos.
   
   
-    p.mb-4 Los insumos deben seleccionarse de acuerdo con el grupo biológico, el método de preservación y las condiciones requeridas para mantener la integridad del material recolectado. A continuación, se muestran los insumos más utilizados en este proceso:
+    p.mb-4 Los insumos deben seleccionarse de acuerdo con el grupo biológico, el método de preservación y las condiciones requeridas para mantener la integridad del material recolectado. A continuación, se describen los insumos más utilizados en este proceso:
 
     
     .row.justify-content-center.align-items-center.z-2.mb-4.mb-lg-5
@@ -586,7 +586,7 @@
               h4 ¿Sabías que?
               p(data-aos="fade-left").mb-4 A continuación, lo invitamos a consultar el siguiente pódcast:
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
-                texto="Del análisis a la respuesta"
+                texto="Cada muestra cuenta: información, preservación y valor científico"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
               )

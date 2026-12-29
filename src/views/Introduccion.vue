@@ -14,7 +14,7 @@
           figure
             img(src="@/assets/curso/intro/img01.png", data-aos="zoom-in").mx-auto
         .col-lg-7.order-2.order-lg-2.mb-0.mb-lg-0.bg-color-01.p-lg-2.p-4
-          p.mb-0 El componente formativo Gestión de información, preservación y control de integridad de especímenes biológicos aborda los conocimientos y procedimientos necesarios para gestionar la información asociada a los especímenes biológicos, aplicar métodos de preservación y conservación, y verificar las condiciones que permiten mantener su integridad durante las actividades de recolección, identificación, almacenamiento y transporte.
+          p.mb-0 El componente formativo Consideraciones para la manipulación y verificación del estado de los especímenes recolectados aborda los conocimientos y procedimientos necesarios para gestionar la información asociada a los especímenes biológicos, aplicar métodos de preservación y conservación, y verificar las condiciones que permiten mantener su integridad durante las actividades de recolección, identificación, almacenamiento y transporte.
 
 
     .row.mb-lg-3.mb-4.justify-content-center.align-items-center

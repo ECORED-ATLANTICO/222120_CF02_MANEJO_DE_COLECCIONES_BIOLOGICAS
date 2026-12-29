@@ -36,7 +36,7 @@
       .col-lg-6.col-md-12.mb-4.mb-lg-0.order-1.order-lg-1.h-100
         //- .container.h-100
         .bg-color-02.p-4.br-15
-          p.mb-0 Un espécimen biológico no debe considerarse únicamente como un organismo o material físico. Su valor científico depende también de los datos que permiten contextualizarlo y relacionarlo con el lugar, el momento y las condiciones en las que fue recolectado. Por esta razón, la información asociada constituye un componente fundamental para la documentación y utilización de las colecciones científicas (Muñoz García et al., 2017).
+          p.mb-0 Un espécimen biológico no debe considerarse únicamente como un organismo o material físico. Su valor científico depende también de los datos que permiten contextualizarlo y relacionarlo con el lugar, el momento y las condiciones en las que fue recolectado. Por esta razón, la información asociada constituye un componente fundamental para la documentación y utilización de las colecciones científicas (Muñoz García #[em et al.], 2017).
 
       .col-lg-6.order-2.order-lg-2.mb-0.mb-lg-0
         .container.h-100
@@ -92,7 +92,7 @@
       .row.justify-content-center.mb-5
         .col-lg-10.mb-lg-0
           .cajon.bg-color-c1.px-5.py-4.h-100.align-content-center
-            p.mb-0 Esta clasificación facilita la organización de los registros y permite relacionar la información documental con el material biológico conservado. La integración de estos datos es fundamental para garantizar la trazabilidad y el aprovechamiento científico de los especímenes (Villarreal et al., 2004; Muñoz García et al., 2017).
+            p.mb-0 Esta clasificación facilita la organización de los registros y permite relacionar la información documental con el material biológico conservado. La integración de estos datos es fundamental para garantizar la trazabilidad y el aprovechamiento científico de los especímenes (Villarreal #[em et al.], 2004; Muñoz García #[em et al.], 2017).
 
 
       .container
@@ -147,7 +147,7 @@
           .col-lg-auto.d-none.d-lg-block
             img.d-none.d-lg-flex(src="@/assets/curso/tema1/img09.svg", style="max-width: 80px").mx-auto
           .col-lg
-            p.mb-0 Esta articulación contribuye a mantener la trazabilidad de la información y facilita su consulta, verificación y sistematización. Muñoz García et al. (2017) destacan la importancia de establecer sistemas de identificación y formatos de registro que permitan relacionar los datos biológicos, geográficos y contextuales con cada muestra recolectada.
+            p.mb-0 Esta articulación contribuye a mantener la trazabilidad de la información y facilita su consulta, verificación y sistematización. Muñoz García #[em et al.] (2017) destacan la importancia de establecer sistemas de identificación y formatos de registro que permitan relacionar los datos biológicos, geográficos y contextuales con cada muestra recolectada.
 
 
     .container
@@ -238,7 +238,7 @@
 
     .row.mb-5.justify-content-center.align-items-center
       .col-lg-10
-        p.mb-0 Muñoz García et al. (2017) destacan la importancia de diseñar previamente una hoja de registro y un sistema de identificación que permitan relacionar los datos biológicos, ambientales y geográficos con las muestras recolectadas. Por su parte, González y Arenas-Castro (2017) señalan que el código asignado debe mantenerse de manera uniforme en la etiqueta del espécimen, la libreta de campo, los catálogos de colección y las bases de datos.
+        p.mb-0 Muñoz García #[em et al.] (2017) destacan la importancia de diseñar previamente una hoja de registro y un sistema de identificación que permitan relacionar los datos biológicos, ambientales y geográficos con las muestras recolectadas. Por su parte, González y Arenas-Castro (2017) señalan que el código asignado debe mantenerse de manera uniforme en la etiqueta del espécimen, la libreta de campo, los catálogos de colección y las bases de datos.
 
 
     .row.justify-content-center.align-items-center.z-2.mb-4.mb-lg-5
@@ -467,13 +467,13 @@
               ul.lista-ul.mb-0
                 li.mb-0
                   i.lista-ul__vineta
-                  span #[strong Cód.:] ES-001
+                  span #[strong Cód.:] ES-001.
                 li.mb-0
                   i.lista-ul__vineta
-                  span #[strong Grupo:] Anfibio
+                  span #[strong Grupo:] Anfibio.
                 li.mb-0
                   i.lista-ul__vineta
-                  span #[strong Fecha:] 12/03/2025
+                  span #[strong Fecha:] 12/03/2025.
 
           .row(numero="2" titulo="Organizar información")
             .col-12
@@ -711,7 +711,7 @@
                   p.mb-1 Establece términos comunes para describir registros de biodiversidad.
                   p.mb-0 Ejemplo: utilizar campos estandarizados para identificar el nombre científico, la fecha de recolección y la localidad de un espécimen.
               tr
-                td ABCD (#[em Access to Biological Collection Data])
+                td ABCD (Access to Biological Collection Data)
                 td
                   p.mb-1 Facilita la estructuración y el intercambio de información relacionada con colecciones biológicas.
                   p.mb-0 Ejemplo: organizar datos curatoriales y de especímenes para compartirlos entre instituciones.
@@ -721,7 +721,7 @@
                   p.mb-1 Proporciona elementos para describir recursos de información mediante metadatos.
                   p.mb-0 Ejemplo: documentar el título, autor, fecha y descripción de un archivo científico.
               tr
-                td GGBN (#[em Global Genome Biodiversity Network])
+                td GGBN (Global Genome Biodiversity Network)
                 td
                   p.mb-1 Incluye estructuras de información relacionadas con muestras biológicas y recursos genómicos.
                   p.mb-0 Ejemplo: documentar muestras de tejido destinadas a estudios genéticos.
@@ -731,7 +731,7 @@
                   p.mb-1 Permite describir e intercambiar información asociada a recursos multimedia sobre biodiversidad.
                   p.mb-0 Ejemplo: registrar los metadatos de una fotografía utilizada para documentar un espécimen.
               tr
-                td EML (#[em Ecological Metadata Language])
+                td EML (Ecological Metadata Language)
                 td
                   p.mb-1 Facilita la descripción de conjuntos de datos ecológicos y sus características.
                   p.mb-0 Ejemplo: documentar la metodología, cobertura temporal y responsables de un inventario de biodiversidad.
@@ -850,7 +850,7 @@
           img.titulo-con-imagen__imagen(src="@/assets/curso/img-subtitulo.svg")
           h3.titulo-con-imagen__texto Situaciones que requieren retroalimentación
 
-    p.mb-4 Durante las actividades de documentación, recepción y conservación pueden presentarse novedades que requieren revisión o actualización de la información. A continuación, se muestran las situaciones más comunes: 
+    p.mb-4 Durante las actividades de documentación, recepción y conservación pueden presentarse novedades que requieren revisión o actualización de la información. A continuación, se describen las situaciones más comunes: 
 
     .row.mb-3.justify-content-center.align-items-center
       .col-lg-12

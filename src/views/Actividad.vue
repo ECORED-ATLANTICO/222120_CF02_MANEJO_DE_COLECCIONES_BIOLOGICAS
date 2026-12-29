@@ -17,10 +17,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Gestión y evaluación del plan de contingencia',
+      tema: 'Consideraciones para la manipulación y verificación del estado de los especímenes recolectados',
       titulo: 'Cuestionario',
       introduccion:
-        '<b>Objetivo:</b> verificar tu comprensión y aplicación sobre la gestión de información, la preservación e identificación, el almacenamiento y transporte, y la verificación de integridad de los especímenes biológicos recolectados.',
+        '<b>Objetivo:</b> verificar la comprensión y aplicación sobre la gestión de información, la preservación e identificación, el almacenamiento y transporte, y la verificación de integridad de los especímenes biológicos recolectados.',
       barajarPreguntas: true,
       titulo_aprobado: '¡EXCELENTE!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -58,9 +58,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces que mantener un código único y uniforme en todos los soportes documentales garantiza el seguimiento y la trazabilidad del espécimen.',
+            'Reconoce que mantener un código único y uniforme en todos los soportes documentales garantiza el seguimiento y la trazabilidad del espécimen.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 2,
@@ -95,9 +95,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Identificas los datos básicos establecidos por la normativa para contextualizar científicamente y documentar cada espécimen recolectado.',
+            'Identifica los datos básicos establecidos por la normativa para contextualizar científicamente y documentar cada espécimen recolectado.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 3,
@@ -128,9 +128,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Distingues que los datos biológicos describen las características morfológicas y atributos propios del organismo recolectado.',
+            'Distingue que los datos biológicos describen las características morfológicas y atributos propios del organismo recolectado.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 4,
@@ -161,9 +161,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Comprendes que las fuentes primarias proporcionan información obtenida directamente durante la observación, recolección o manipulación en campo.',
+            'Comprende que las fuentes primarias proporcionan información obtenida directamente durante la observación, recolección o manipulación en campo.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 5,
@@ -194,9 +194,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Identificas que la consistencia asegura que los datos coincidan entre los diferentes documentos y sistemas utilizados.',
+            'Identifica que la consistencia asegura que los datos coincidan entre los diferentes documentos y sistemas utilizados.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 6,
@@ -227,9 +227,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces que Darwin Core (DwC) estandariza los términos básicos para documentar y compartir registros de biodiversidad.',
+            'Reconoce que Darwin Core (DwC) estandariza los términos básicos para documentar y compartir registros de biodiversidad.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 7,
@@ -264,9 +264,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Comprendes que conservar los antecedentes y documentar los motivos y responsables de cada cambio fortalece la trazabilidad documental.',
+            'Comprende que conservar los antecedentes y documentar los motivos y responsables de cada cambio fortalece la trazabilidad documental.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 8,
@@ -301,9 +301,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Diferencias las medidas temporales de protección inmediata en campo frente a los tratamientos físicos o químicos destinados a estabilizar el material.',
+            'Diferencia las medidas temporales de protección inmediata en campo frente a los tratamientos físicos o químicos destinados a estabilizar el material.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 9,
@@ -337,9 +337,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces que el prensado y secado con materiales absorbentes mantiene las estructuras vegetales óptimas para colecciones de herbario.',
+            'Reconoce que el prensado y secado con materiales absorbentes mantiene las estructuras vegetales óptimas para colecciones de herbario.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 10,
@@ -374,9 +374,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Identificas que las temperaturas bajo cero preservan la estabilidad molecular de componentes como el ADN y el ARN.',
+            'Identifica que las temperaturas bajo cero preservan la estabilidad molecular de componentes como el ADN y el ARN.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 11,
@@ -411,9 +411,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Comprendes que reconocer las necesidades del grupo biológico y el protocolo orienta la selección adecuada de materiales y sustancias.',
+            'Comprende que reconocer las necesidades del grupo biológico y el protocolo orienta la selección adecuada de materiales y sustancias.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 12,
@@ -448,9 +448,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces que un rotulado legible y resistente previene confusiones y vincula físicamente cada espécimen con sus registros.',
+            'Reconoce que un rotulado legible y resistente previene confusiones y vincula físicamente cada espécimen con sus registros.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 13,
@@ -483,9 +483,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Distingues que el prefijo institucional permite identificar la colección biológica a la que pertenece el ejemplar.',
+            'Distingue que el prefijo institucional permite identificar la colección biológica a la que pertenece el ejemplar.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 14,
@@ -516,9 +516,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Identificas que las claves taxonómicas guían paso a paso la determinación del grupo biológico mediante caracteres observables.',
+            'Identifica que las claves taxonómicas guían paso a paso la determinación del grupo biológico mediante caracteres observables.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 15,
@@ -551,9 +551,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Comprendes que los materiales amortiguadores y separadores previenen golpes, fracturas y derrames durante el traslado.',
+            'Comprende que los materiales amortiguadores y separadores previenen golpes, fracturas y derrames durante el traslado.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 16,
@@ -588,9 +588,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces que las barreras sucesivas de contención protegen tanto el material biológico como al personal y el entorno ante posibles derrames.',
+            'Reconoce que las barreras sucesivas de contención protegen tanto el material biológico como al personal y el entorno ante posibles derrames.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 17,
@@ -621,9 +621,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Identificas la normativa ambiental colombiana que regula el salvoconducto para el transporte legal de especímenes silvestres.',
+            'Identifica la normativa ambiental colombiana que regula el salvoconducto para el transporte legal de especímenes silvestres.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 18,
@@ -654,9 +654,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoces que el Sistema Globalmente Armonizado (SGA) permite identificar peligros químicos mediante etiquetas y fichas de datos de seguridad.',
+            'Reconoce que el Sistema Globalmente Armonizado (SGA) permite identificar peligros químicos mediante etiquetas y fichas de datos de seguridad.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 19,
@@ -690,9 +690,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Comprendes que verificar el nivel y estado del líquido preservante asegura que el espécimen permanezca cubierto y estable.',
+            'Comprende que verificar el nivel y estado del líquido preservante asegura que el espécimen permanezca cubierto y estable.',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 20,
@@ -727,9 +727,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Distingues el seguimiento periódico de variables (monitoreo) de la evaluación frente a parámetros técnicos establecidos (verificación).',
+            'Distingue el seguimiento periódico de variables (monitoreo) de la evaluación frente a parámetros técnicos establecidos (verificación).',
           mensaje_incorrecto:
-            'Tu respuesta no es correcta. Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'La respuesta no es correcta. Revise el contenido del componente formativo y vuelva a intentarlo.',
         },
       ],
       mensaje_final_aprobado:
